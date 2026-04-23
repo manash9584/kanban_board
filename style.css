@@ -1,0 +1,124 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7fb;
+  padding: 20px;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Board Layout */
+.board {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Columns */
+.column {
+  background: #e9edf3;
+  padding: 15px;
+  width: 300px;
+  border-radius: 12px;
+  min-height: 450px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.column:hover {
+  transform: translateY(-3px);
+}
+
+/* Column Headers */
+.column h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+/* Task Card */
+.task {
+  background: #ffffff;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: grab;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.task:hover {
+  transform: scale(1.02);
+}
+
+.task:active {
+  cursor: grabbing;
+  opacity: 0.7;
+}
+
+/* Add Task Section */
+.add-task {
+  display: flex;
+  margin-bottom: 12px;
+}
+
+.add-task input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.add-task input:focus {
+  border-color: #007bff;
+}
+
+/* Button */
+.add-task button {
+  padding: 8px 12px;
+  margin-left: 6px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.add-task button:hover {
+  background: #0056b3;
+}
+
+/* Drag Highlight Effect */
+.column.drag-over {
+  background: #d6e4ff;
+  border: 2px dashed #007bff;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .board {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .column {
+    width: 90%;
+  }
+}
